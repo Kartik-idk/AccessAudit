@@ -8,9 +8,11 @@ An AI-assisted accessibility remediation research prototype that pairs constrain
 
 ---
 
-## Prototype Interface
+## Sample Remediation
 
-![AccessAudit Prototype Interface](docs/images/accessaudit_ui_preview.png)
+![AccessAudit labelled sample remediation — sample, not a live UI](docs/images/accessaudit_sample_remediation.svg)
+
+*Labelled sample only — this is not a live UI or a real-world run.*
 
 ---
 
